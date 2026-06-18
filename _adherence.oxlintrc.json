@@ -1,0 +1,384 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/core/**",
+              "components/forms/**",
+              "ui_kits/website/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Fredoka|Nunito))/i]",
+        "message": "Font not provided by the design system. Available: Fredoka, Nunito."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Avatar'] > JSXAttribute > JSXIdentifier[name!=/^(?:src|name|size|ring|style|key|ref|className|style|children)$/]",
+        "message": "<Avatar> doesn't accept that prop. Declared props: src, name, size, ring, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Avatar'] > JSXAttribute[name.name='ring'] > Literal[value!=/^(?:sun|coral|grape|sky|mint|grass)$/]",
+        "message": "<Avatar> ring must be one of 'sun' | 'coral' | 'grape' | 'sky' | 'mint' | 'grass'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|color|solid|iconLeft|style|key|ref|className|style|children)$/]",
+        "message": "<Badge> doesn't accept that prop. Declared props: children, color, solid, iconLeft, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:sun|tangerine|coral|bubblegum|grape|sky|mint|grass)$/]",
+        "message": "<Badge> color must be one of 'sun' | 'tangerine' | 'coral' | 'bubblegum' | 'grape' | 'sky' | 'mint' | 'grass'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|variant|size|color|iconLeft|iconRight|full|disabled|type|onClick|style|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: children, variant, size, color, iconLeft, iconRight, full, disabled, type, onClick, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|soft|outline|ghost)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'soft' | 'outline' | 'ghost'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<Button> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:brand|sun|coral|grass|grape)$/]",
+        "message": "<Button> color must be one of 'brand' | 'sun' | 'coral' | 'grass' | 'grape'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='type'] > Literal[value!=/^(?:button|submit|reset)$/]",
+        "message": "<Button> type must be one of 'button' | 'submit' | 'reset'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|accent|pad|interactive|style|key|ref|className|style|children)$/]",
+        "message": "<Card> doesn't accept that prop. Declared props: children, accent, pad, interactive, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute[name.name='accent'] > Literal[value!=/^(?:sun|tangerine|coral|bubblegum|grape|sky|mint|grass)$/]",
+        "message": "<Card> accent must be one of 'sun' | 'tangerine' | 'coral' | 'bubblegum' | 'grape' | 'sky' | 'mint' | 'grass'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute[name.name='pad'] > Literal[value!=/^(?:none|sm|md|lg)$/]",
+        "message": "<Card> pad must be one of 'none' | 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|color|variant|size|label|disabled|onClick|style|key|ref|className|style|children)$/]",
+        "message": "<IconButton> doesn't accept that prop. Declared props: children, color, variant, size, label, disabled, onClick, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconButton'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:brand|sun|coral|grass|grape|neutral)$/]",
+        "message": "<IconButton> color must be one of 'brand' | 'sun' | 'coral' | 'grass' | 'grape' | 'neutral'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconButton'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:solid|soft|ghost)$/]",
+        "message": "<IconButton> variant must be one of 'solid' | 'soft' | 'ghost'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconButton'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<IconButton> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Input'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|id|type|placeholder|value|defaultValue|onChange|helper|error|required|disabled|style|key|ref|className|style|children)$/]",
+        "message": "<Input> doesn't accept that prop. Declared props: label, id, type, placeholder, value, defaultValue, onChange, helper, error, required, disabled, style."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Avatar": {
+        "replaces": []
+      },
+      "Badge": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "Card": {
+        "replaces": []
+      },
+      "IconButton": {
+        "replaces": []
+      },
+      "Input": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--accent",
+      "--accent-2",
+      "--border",
+      "--border-strong",
+      "--brand",
+      "--brand-deep",
+      "--brand-soft",
+      "--c-bubblegum",
+      "--c-bubblegum-deep",
+      "--c-bubblegum-soft",
+      "--c-coral",
+      "--c-coral-deep",
+      "--c-coral-soft",
+      "--c-grape",
+      "--c-grape-deep",
+      "--c-grape-soft",
+      "--c-grass",
+      "--c-grass-deep",
+      "--c-grass-soft",
+      "--c-mint",
+      "--c-mint-deep",
+      "--c-mint-soft",
+      "--c-sky",
+      "--c-sky-deep",
+      "--c-sky-soft",
+      "--c-sun",
+      "--c-sun-deep",
+      "--c-sun-soft",
+      "--c-tangerine",
+      "--c-tangerine-deep",
+      "--c-tangerine-soft",
+      "--container",
+      "--container-narrow",
+      "--danger",
+      "--danger-soft",
+      "--dur-fast",
+      "--dur-med",
+      "--dur-slow",
+      "--ease-bounce",
+      "--ease-soft",
+      "--focus-ring",
+      "--font-body",
+      "--font-display",
+      "--fs-body",
+      "--fs-display",
+      "--fs-h1",
+      "--fs-h2",
+      "--fs-h3",
+      "--fs-h4",
+      "--fs-lg",
+      "--fs-sm",
+      "--fs-xs",
+      "--fw-bold",
+      "--fw-extra",
+      "--fw-medium",
+      "--fw-regular",
+      "--fw-semibold",
+      "--gutter",
+      "--lh-normal",
+      "--lh-relaxed",
+      "--lh-snug",
+      "--lh-tight",
+      "--ls-label",
+      "--ls-normal",
+      "--ls-tight",
+      "--n-cream",
+      "--n-ink",
+      "--n-ink-mute",
+      "--n-ink-soft",
+      "--n-line",
+      "--n-line-2",
+      "--n-sand",
+      "--n-white",
+      "--ok",
+      "--ok-soft",
+      "--r-2xl",
+      "--r-lg",
+      "--r-md",
+      "--r-pill",
+      "--r-sm",
+      "--r-xl",
+      "--r-xs",
+      "--ring",
+      "--shadow-brand",
+      "--shadow-coral",
+      "--shadow-lg",
+      "--shadow-md",
+      "--shadow-sm",
+      "--shadow-sun",
+      "--shadow-xl",
+      "--shadow-xs",
+      "--sp-0",
+      "--sp-1",
+      "--sp-10",
+      "--sp-12",
+      "--sp-16",
+      "--sp-2",
+      "--sp-20",
+      "--sp-24",
+      "--sp-3",
+      "--sp-32",
+      "--sp-4",
+      "--sp-5",
+      "--sp-6",
+      "--sp-8",
+      "--surface-brand",
+      "--surface-card",
+      "--surface-inset",
+      "--surface-page",
+      "--text-body",
+      "--text-link",
+      "--text-muted",
+      "--text-on-brand",
+      "--text-subtle",
+      "--warn",
+      "--warn-soft"
+    ],
+    "tokenKinds": {
+      "--c-sun": "color",
+      "--c-tangerine": "color",
+      "--c-coral": "color",
+      "--c-bubblegum": "color",
+      "--c-grape": "color",
+      "--c-sky": "color",
+      "--c-mint": "color",
+      "--c-grass": "color",
+      "--c-sun-soft": "color",
+      "--c-tangerine-soft": "color",
+      "--c-coral-soft": "color",
+      "--c-bubblegum-soft": "color",
+      "--c-grape-soft": "color",
+      "--c-sky-soft": "color",
+      "--c-mint-soft": "color",
+      "--c-grass-soft": "color",
+      "--c-sun-deep": "color",
+      "--c-tangerine-deep": "color",
+      "--c-coral-deep": "color",
+      "--c-bubblegum-deep": "color",
+      "--c-grape-deep": "color",
+      "--c-sky-deep": "color",
+      "--c-mint-deep": "color",
+      "--c-grass-deep": "color",
+      "--n-cream": "color",
+      "--n-white": "color",
+      "--n-sand": "color",
+      "--n-line": "color",
+      "--n-line-2": "color",
+      "--n-ink": "color",
+      "--n-ink-soft": "color",
+      "--n-ink-mute": "color",
+      "--brand": "color",
+      "--brand-deep": "color",
+      "--brand-soft": "color",
+      "--accent": "color",
+      "--accent-2": "color",
+      "--text-body": "font",
+      "--text-muted": "font",
+      "--text-subtle": "font",
+      "--text-on-brand": "font",
+      "--text-link": "font",
+      "--surface-page": "color",
+      "--surface-card": "color",
+      "--surface-inset": "color",
+      "--surface-brand": "color",
+      "--border": "color",
+      "--border-strong": "color",
+      "--focus-ring": "color",
+      "--ok": "color",
+      "--ok-soft": "color",
+      "--warn": "color",
+      "--warn-soft": "color",
+      "--danger": "color",
+      "--danger-soft": "color",
+      "--font-display": "font",
+      "--font-body": "font",
+      "--fw-regular": "font",
+      "--fw-medium": "font",
+      "--fw-semibold": "font",
+      "--fw-bold": "font",
+      "--fw-extra": "font",
+      "--fs-display": "font",
+      "--fs-h1": "font",
+      "--fs-h2": "font",
+      "--fs-h3": "font",
+      "--fs-h4": "font",
+      "--fs-lg": "font",
+      "--fs-body": "font",
+      "--fs-sm": "font",
+      "--fs-xs": "font",
+      "--lh-tight": "font",
+      "--lh-snug": "font",
+      "--lh-normal": "font",
+      "--lh-relaxed": "font",
+      "--ls-tight": "font",
+      "--ls-normal": "font",
+      "--ls-label": "font",
+      "--sp-0": "spacing",
+      "--sp-1": "spacing",
+      "--sp-2": "spacing",
+      "--sp-3": "spacing",
+      "--sp-4": "spacing",
+      "--sp-5": "spacing",
+      "--sp-6": "spacing",
+      "--sp-8": "spacing",
+      "--sp-10": "spacing",
+      "--sp-12": "spacing",
+      "--sp-16": "spacing",
+      "--sp-20": "spacing",
+      "--sp-24": "spacing",
+      "--sp-32": "spacing",
+      "--r-xs": "spacing",
+      "--r-sm": "spacing",
+      "--r-md": "spacing",
+      "--r-lg": "spacing",
+      "--r-xl": "spacing",
+      "--r-2xl": "spacing",
+      "--r-pill": "spacing",
+      "--container": "spacing",
+      "--container-narrow": "spacing",
+      "--gutter": "spacing",
+      "--shadow-xs": "shadow",
+      "--shadow-sm": "shadow",
+      "--shadow-md": "shadow",
+      "--shadow-lg": "shadow",
+      "--shadow-xl": "shadow",
+      "--shadow-brand": "shadow",
+      "--shadow-sun": "shadow",
+      "--shadow-coral": "shadow",
+      "--ring": "shadow",
+      "--ease-bounce": "other",
+      "--ease-soft": "other",
+      "--dur-fast": "other",
+      "--dur-med": "other",
+      "--dur-slow": "other"
+    },
+    "fontFamilies": [
+      "Fredoka",
+      "Nunito"
+    ]
+  }
+}

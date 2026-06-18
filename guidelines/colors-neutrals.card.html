@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Warm neutrals" subtitle="Cream surfaces + warm plum-black ink" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--surface-page); font-family: var(--font-body); }
+  .wrap { padding: 22px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .sw { display: flex; flex-direction: column; gap: 7px; }
+  .chip { height: 60px; border-radius: var(--r-md); border: 1px solid var(--border); }
+  .name { font-weight: 700; font-size: 13px; color: var(--text-body); }
+  .hex { font-size: 11px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="sw"><div class="chip" style="background:var(--n-cream)"></div><span class="name">Cream</span><span class="hex">page · #FFF7EC</span></div>
+    <div class="sw"><div class="chip" style="background:var(--n-white)"></div><span class="name">White</span><span class="hex">card · #FFFFFF</span></div>
+    <div class="sw"><div class="chip" style="background:var(--n-sand)"></div><span class="name">Sand</span><span class="hex">inset · #F6ECDC</span></div>
+    <div class="sw"><div class="chip" style="background:var(--n-line-2)"></div><span class="name">Line</span><span class="hex">border · #E0D2BC</span></div>
+    <div class="sw"><div class="chip" style="background:var(--n-ink-soft)"></div><span class="name">Ink soft</span><span class="hex">muted · #6E6675</span></div>
+    <div class="sw"><div class="chip" style="background:var(--n-ink)"></div><span class="name">Ink</span><span class="hex">text · #36303A</span></div>
+  </div>
+</body>
+</html>

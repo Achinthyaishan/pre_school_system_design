@@ -1,0 +1,26 @@
+<!-- @dsCard group="Type" viewport="700x250" name="Type scale" subtitle="Display → caption, with token names" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--surface-page); color: var(--text-body); }
+  .wrap { padding: 22px 28px; display: flex; flex-direction: column; gap: 9px; }
+  .line { display: flex; align-items: baseline; gap: 16px; }
+  .d { font-family: var(--font-display); font-weight: 700; line-height: 1.05; }
+  .b { font-family: var(--font-body); }
+  .tok { font-family: var(--font-body); font-size: 11px; color: var(--text-subtle); margin-left: auto; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="line"><span class="d" style="font-size:44px">Display</span><span class="tok">--fs-display · clamp→72</span></div>
+    <div class="line"><span class="d" style="font-size:34px">Heading 2</span><span class="tok">--fs-h2 · 34</span></div>
+    <div class="line"><span class="d" style="font-size:24px">Card title</span><span class="tok">--fs-h3 · 24</span></div>
+    <div class="line"><span class="b" style="font-size:20px;font-weight:600">Lead body</span><span class="tok">--fs-lg · 20</span></div>
+    <div class="line"><span class="b" style="font-size:17px">Default body text</span><span class="tok">--fs-body · 17</span></div>
+    <div class="line"><span class="b" style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:var(--text-muted)">Eyebrow label</span><span class="tok">--fs-xs · 13</span></div>
+  </div>
+</body>
+</html>

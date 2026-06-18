@@ -1,0 +1,76 @@
+/* ── Sprout Preschool · Color tokens ──────────────────────────────
+   A bright, friendly, rotating palette. Eight saturated-but-warm
+   crayon hues over warm cream neutrals. Each hue ships a base, a
+   soft tint (backgrounds), and a deep shade (text/borders on tint). */
+
+:root {
+  /* ── Brand brights (base) ── */
+  --c-sun:      #FDC23E;  /* sunshine yellow  */
+  --c-tangerine:#FB8B3C;  /* orange           */
+  --c-coral:    #FF6F61;  /* warm red         */
+  --c-bubblegum:#F46BA0;  /* pink             */
+  --c-grape:    #9B6FD6;  /* purple           */
+  --c-sky:      #3FA7E0;  /* blue (signature) */
+  --c-mint:     #36C5B0;  /* teal             */
+  --c-grass:    #69BE5C;  /* green            */
+
+  /* ── Soft tints (backgrounds, chips) ── */
+  --c-sun-soft:      #FFF1CC;
+  --c-tangerine-soft:#FFE4CC;
+  --c-coral-soft:    #FFE0DB;
+  --c-bubblegum-soft:#FCDDEA;
+  --c-grape-soft:    #ECE2F8;
+  --c-sky-soft:      #D9EEFA;
+  --c-mint-soft:     #D2F3ED;
+  --c-grass-soft:    #DDF1D9;
+
+  /* ── Deep shades (text/icons on a soft tint) ── */
+  --c-sun-deep:      #9A6B00;
+  --c-tangerine-deep:#A4480A;
+  --c-coral-deep:    #B43227;
+  --c-bubblegum-deep:#A8316A;
+  --c-grape-deep:    #5C3A94;
+  --c-sky-deep:      #16608C;
+  --c-mint-deep:     #0C7466;
+  --c-grass-deep:    #2E6B27;
+
+  /* ── Warm neutrals ── */
+  --n-cream:   #FFF7EC;  /* page background     */
+  --n-white:   #FFFFFF;  /* cards               */
+  --n-sand:    #F6ECDC;  /* alt section / inset */
+  --n-line:    #ECE0CE;  /* hairline borders    */
+  --n-line-2:  #E0D2BC;  /* stronger borders    */
+  --n-ink:     #36303A;  /* primary text (warm plum-black) */
+  --n-ink-soft:#6E6675;  /* secondary text      */
+  --n-ink-mute:#9C94A1;  /* tertiary / disabled */
+
+  /* ── Semantic aliases (use these in product UI) ── */
+  --brand:            var(--c-sky);
+  --brand-deep:       var(--c-sky-deep);
+  --brand-soft:       var(--c-sky-soft);
+  --accent:           var(--c-sun);
+  --accent-2:         var(--c-coral);
+
+  --text-body:        var(--n-ink);
+  --text-muted:       var(--n-ink-soft);
+  --text-subtle:      var(--n-ink-mute);
+  --text-on-brand:    var(--n-white);
+  --text-link:        var(--c-sky-deep);
+
+  --surface-page:     var(--n-cream);
+  --surface-card:     var(--n-white);
+  --surface-inset:    var(--n-sand);
+  --surface-brand:    var(--c-sky);
+
+  --border:           var(--n-line);
+  --border-strong:    var(--n-line-2);
+
+  --focus-ring:       #2B8CCB;
+
+  --ok:               var(--c-grass);
+  --ok-soft:          var(--c-grass-soft);
+  --warn:             var(--c-tangerine);
+  --warn-soft:        var(--c-tangerine-soft);
+  --danger:           var(--c-coral);
+  --danger-soft:      var(--c-coral-soft);
+}

@@ -1,0 +1,25 @@
+<!-- @dsCard group="Spacing" viewport="700x170" name="Corner radii" subtitle="Everything is friendly and round — xs … pill" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--surface-page); font-family: var(--font-body); color: var(--text-body); }
+  .wrap { padding: 24px 28px; display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .box { width: 76px; height: 76px; background: var(--c-grape-soft); border: 2px solid var(--c-grape); }
+  .lab { font-size: 12px; color: var(--text-muted); font-weight: 700; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="col"><div class="box" style="border-radius:var(--r-xs)"></div><span class="lab">xs · 8</span></div>
+    <div class="col"><div class="box" style="border-radius:var(--r-sm)"></div><span class="lab">sm · 12</span></div>
+    <div class="col"><div class="box" style="border-radius:var(--r-md)"></div><span class="lab">md · 18</span></div>
+    <div class="col"><div class="box" style="border-radius:var(--r-lg)"></div><span class="lab">lg · 26</span></div>
+    <div class="col"><div class="box" style="border-radius:var(--r-xl)"></div><span class="lab">xl · 36</span></div>
+    <div class="col"><div class="box" style="border-radius:var(--r-pill)"></div><span class="lab">pill</span></div>
+  </div>
+</body>
+</html>

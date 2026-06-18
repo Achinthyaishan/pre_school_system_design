@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sprout">
+  
+  <path d="M32 58 C 32 44, 32 38, 32 30" stroke="#2E6B27" stroke-width="5" stroke-linecap="round"></path>
+  
+  <path d="M32 36 C 22 38, 11 33, 9 20 C 23 18, 32 24, 32 36 Z" fill="#69BE5C"></path>
+  
+  <path d="M32 30 C 40 31, 52 27, 55 14 C 41 12, 32 19, 32 30 Z" fill="#36C5B0"></path>
+  
+  <circle cx="32" cy="55" r="5" fill="#FDC23E"></circle>
+</svg>

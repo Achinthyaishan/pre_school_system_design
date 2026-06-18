@@ -1,0 +1,11 @@
+/* Sprout Preschool — global stylesheet entry.
+   Consumers link THIS file. Keep it @import lines only. */
+
+/* Webfonts — Fredoka (display, rounded) + Nunito (body, rounded sans).
+   NOTE: substituted from Google Fonts; see readme.md "Visual Foundations". */
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap");
+
+@import url("tokens/colors.css");
+@import url("tokens/typography.css");
+@import url("tokens/spacing.css");
+@import url("tokens/effects.css");

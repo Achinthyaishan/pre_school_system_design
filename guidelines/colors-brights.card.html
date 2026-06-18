@@ -1,0 +1,28 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Brand brights" subtitle="Eight crayon hues — the rotating core palette" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--surface-page); font-family: var(--font-body); }
+  .wrap { padding: 22px; display: grid; grid-template-columns: repeat(8, 1fr); gap: 12px; }
+  .sw { display: flex; flex-direction: column; gap: 8px; }
+  .chip { height: 72px; border-radius: var(--r-md); box-shadow: var(--shadow-sm); }
+  .name { font-weight: 700; font-size: 13px; color: var(--text-body); }
+  .hex { font-size: 12px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="sw"><div class="chip" style="background:var(--c-sun)"></div><span class="name">Sun</span><span class="hex">#FDC23E</span></div>
+    <div class="sw"><div class="chip" style="background:var(--c-tangerine)"></div><span class="name">Tangerine</span><span class="hex">#FB8B3C</span></div>
+    <div class="sw"><div class="chip" style="background:var(--c-coral)"></div><span class="name">Coral</span><span class="hex">#FF6F61</span></div>
+    <div class="sw"><div class="chip" style="background:var(--c-bubblegum)"></div><span class="name">Bubblegum</span><span class="hex">#F46BA0</span></div>
+    <div class="sw"><div class="chip" style="background:var(--c-grape)"></div><span class="name">Grape</span><span class="hex">#9B6FD6</span></div>
+    <div class="sw"><div class="chip" style="background:var(--c-sky)"></div><span class="name">Sky</span><span class="hex">#3FA7E0</span></div>
+    <div class="sw"><div class="chip" style="background:var(--c-mint)"></div><span class="name">Mint</span><span class="hex">#36C5B0</span></div>
+    <div class="sw"><div class="chip" style="background:var(--c-grass)"></div><span class="name">Grass</span><span class="hex">#69BE5C</span></div>
+  </div>
+</body>
+</html>
